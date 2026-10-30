@@ -1,0 +1,6 @@
+interface:
+  display_name: "SecondBrain"
+  short_description: "대화를 Work 또는 Personal Vault에 기록"
+  default_prompt: "Use $secondbrain to capture the useful parts of this conversation in my Work or Personal SecondBrain vault."
+policy:
+  allow_implicit_invocation: true
